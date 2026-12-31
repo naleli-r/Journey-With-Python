@@ -1,0 +1,68 @@
+Question 1
+1. 1011101.1001 base 2 to decimal
+   = (2^7)+(2^5)+(2^4)+(2^3)+(2^1).(2^-1)+(2^-4)
+   = 186.5625 base 10
+  
+   186.5625 base 10 to octal
+   = (10)(111)(010).(100)(1)
+   = 272.44 base 8
+Therefore 10111010.1001 base to base 8 = 272.44 base 8
+
+2. D2.E base 16 to decimal
+   = (Dx16^1)+(2x16^0).(Ex16^-1)
+   = (13x16^1)+(2x16^0).(14x16^-1)
+   = 210.875 base 10
+
+   210.875 base 10 to binary:
+   210/2 = 105 (0 remainder)
+   105/2 = 52  (1 remainder)
+    52/2 = 26  (0 remainder)
+    26/2 = 13  (0 remainder)
+    13/2 = 6   (1 remainder)
+     6/2 = 3   (0 remainder)
+     3/2 = 1   (1 remainder)
+    
+   0.875 x 2 = 1.75 (1 integer)
+   0.75  x 2 = 1.5  (1 integer)
+   0.5   x 2 = 1    (1 integer)
+ 
+   11010010.111 base 2
+Therefore D2.E base 16 to base 2 = 11010010.11 base 2
+
+3. 34.3 base 8 to decimal
+   = (3x8^1)+(4x8^0).(3x8^-1)
+   = 28.375 base 10
+   
+   28.375 base 10 to hexadecimal:
+   28/16 = 1 (12 remainder, (C))
+    1/16 = 0 (1 remainder)
+
+   0.375 x 16 = 6 
+
+   1C.6 base 16
+Therefor 34.3 base 8 to base 16 = 1C.6 base 16
+
+4. 149 base 10 to binary:
+   149/2 = 74 (1 remainder)
+    74/2 = 37 (0 remainder)
+    37/2 = 18 (1 remainder)
+    18/2 = 9  (0 remainder)
+     9/2 = 4  (1 remainder)
+     4/2 = 2  (0 remainder)
+     2/2 = 1  (0 remainder)
+Therefore 149 base 10 to base 2 = 10010101 base 2
+
+5. AC base 16 to decimal:
+   = (Ax16^1)+(Cx16^0)
+   = (10x16^1)+(12x16^0)
+   = 172 base 10
+Therefore AC base 16 to base 10 = 172 base 10
+
+6. -3 is negative, so the first number is 1
+   binary of 3 is 11
+   1,1 x 2^1
+   1+127 = 128
+   binary of 128 is 10000000
+   combine 1, 10000000 and 10000000000000000000000
+Therefore -3 base 10 to IEEE754 = 11000000010000000000000000000000
+
